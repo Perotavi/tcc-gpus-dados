@@ -1,0 +1,18 @@
+﻿id_anterior,id_nova,fonte_id,resultado,erro_max,escopo
+R0254,R0257,CB24_50,confere,4.054334839143081e-05,aritmética somente; não valida fonte/protocolo
+R0254,R0256,CB24_50,confere,3.183188358235611e-05,aritmética somente; não valida fonte/protocolo
+R0255,R0257,CB24_50,confere,4.018691590701451e-05,aritmética somente; não valida fonte/protocolo
+R0253,R0254,CB24_50,confere,1.5330290068504837e-06,aritmética somente; não valida fonte/protocolo
+R0260,R0263,CB24_50,confere,4.4261039731097185e-05,aritmética somente; não valida fonte/protocolo
+R0260,R0262,CB24_50,confere,4.876929497754645e-05,aritmética somente; não valida fonte/protocolo
+R0261,R0263,CB24_50,confere,2.6344954984658386e-05,aritmética somente; não valida fonte/protocolo
+R0259,R0260,CB24_50,confere,4.159365873590559e-05,aritmética somente; não valida fonte/protocolo
+R0266,R0269,CB24_50,confere,2.89575289542654e-05,aritmética somente; não valida fonte/protocolo
+R0266,R0268,CB24_50,confere,2.5863991098162842e-05,aritmética somente; não valida fonte/protocolo
+R0267,R0269,CB24_50,confere,2.1978021967683503e-05,aritmética somente; não valida fonte/protocolo
+R0265,R0266,CB24_50,confere,3.67521367437007e-05,aritmética somente; não valida fonte/protocolo
+R0318,R0320,TW25_80,confere,4.588171863417756e-05,aritmética somente; não valida fonte/protocolo
+R0320,R0323,TW25_80,confere,3.55577516550909e-05,aritmética somente; não valida fonte/protocolo
+R0319,R0322,TW25_80,confere,1.494883530028801e-05,aritmética somente; não valida fonte/protocolo
+R0322,R0324,TW25_80,confere,4.746576452241413e-05,aritmética somente; não valida fonte/protocolo
+R0321,R0323,TW25_80,confere,3.189224540811608e-05,aritmética somente; não valida fonte/protocolo

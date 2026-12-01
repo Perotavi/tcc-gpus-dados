@@ -1,0 +1,12 @@
+{
+  "execucao_montagem": "ok",
+  "execucao_graficos": "ok",
+  "indices_por_bloco_identico": true,
+  "arquivos_principais_identicos": {
+    "manifesto_v06.json": true,
+    "benchmarks_historicos_v06.csv": true,
+    "comparacoes_historicas_v06.csv": true,
+    "sr_fg_mfg_raw_v06.csv": true,
+    "energia_pares_cumulativos_v06.csv": true
+  }
+}

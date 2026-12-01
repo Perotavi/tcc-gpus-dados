@@ -1,0 +1,13 @@
+{
+  "historicos_ids_unicos": true,
+  "sr_ids_unicos": true,
+  "energia_ids_unicos": true,
+  "comparacoes_historicas_referencias": true,
+  "comparacoes_sr_referencias": true,
+  "comparacoes_sr_geracionais_referencias": true,
+  "comparacoes_fg_referencias": true,
+  "energia_referencias": true,
+  "escalas_validas": true,
+  "fracao_pixels_consistente": true,
+  "v05_zip_preservado": true
+}

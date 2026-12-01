@@ -1,0 +1,13 @@
+﻿secao,dimensao,status,evidencia_desta_rodada
+3.1,"Delimitação, segmentos e variantes",parcial,"Recorte preservado; 3050/5050 preços adicionados; x50 Ada ausente, x80 Ti e x90 sem continuidade em certos ciclos; popularidade/variantes não fechadas."
+3.2,Seleção e independência de fontes,parcial,"Fontes novas catalogadas, GN e CB; não contar reaproveitamento de gráficos como replicação independente. Não todas as antigas fontes revalidadas."
+3.3,Comparabilidade,parcial,"Bancada CB18 completada; drivers, presets/escala, gargalos e versões de outros ciclos permanecem incompletos. Sem encadear ou agregar fontes distintas."
+3.4,FPS e frametime,parcial,"Intervalo 1000/FPS é equivalente, não série temporal medida. Percentil em FPS separado de 1% low e de P99/P99,9 em ms."
+3.4,Potência e eficiência,parcial,17 pares herdados recalculados; seis registros de CS2 reconferidos; novo FPS/W publicado separado. Nenhum novo par FPS/potência de carga validado nesta rodada.
+3.4,Latência e gargalos,parcial,"PC Latency e LDAT separados; casos potenciais CPU/VRAM sinalizados, GPU Busy e CPU Busy não coletados sistematicamente."
+3.5,"SR, FG e MFG",parcial,Novos blocos 4070/4070 Ti Super/5070 Ti e SR Quality 2026. FPS-base com FG ativo indisponível; escala interna e Reflex a validar.
+3.6,Comparações nominais e econômicas,parcial,Comparações recalculadas; CPI-U integralmente verificado; preços/variantes incompletos; candidatos ±10% não equivalem a pares testados. Sem índice global.
+3.7,"Base, código e rastreabilidade",consolidado nesta rodada,"CSVs, IDs, scripts e versões anteriores preservados; sem gráficos a pedido do autor."
+3.8,Comunicação comercial,parcial,Seis comunicados iniciais e quatro novos documentos; corpus não exaustivo nem equilibrado por arquitetura.
+3.8,Amostra de jogos AAA,bloqueado,Catálogo anual inacessível (403); piloto não sorteado; universo/elegibilidade não fechados; amostra definitiva não executada.
+3.9,Limitações,documentado,"Dados secundários não demonstram causalidade, esforço de otimização de código, comportamento do consumidor ou impacto ambiental total."

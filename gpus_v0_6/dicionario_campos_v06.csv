@@ -1,0 +1,13 @@
+﻿campo,definicao
+escala_linear_nominal_v06,resolução interna/saída por dimensão; valor nominal ou declarado; não medido
+fracao_pixels_nominal_v06,quadrado da escala linear (mesma proporção de tela); exclui custo do upscaler
+fator_upscale_nominal_v06,inverso da escala linear
+resolucao_interna_nominal_v06,dimensões aproximadas; não substituir medida de resolução interna
+escala_linear_efetiva_medida_v06,apenas valor observado no teste; vazio quando indisponível
+fps_equivalente_ms_v06,"1000/FPS médio, intervalo equivalente, não média aritmética de frametimes"
+percentil_99_ms_derivado_v06,"1000/FPS de P99 da fonte, quando definição compatível"
+percentil_998_ms_derivado_v06,1000/FPS de P99.8; não converter em 1% low
+percentil_saida_ms_equivalente_v06,"inverso do percentil de FPS de saída (FG inclusive), não tempo de renderização"
+fps_base_fg_ativo,FPS realmente renderizado medido com FG ativo; não inferir dividindo pelo multiplicador
+latencia_publicada_ms_v06,latência conforme gráfico; não equiparar automaticamente a PC Latency ou LDAT
+status,estado da evidência; aritmética correta não prova validade externa

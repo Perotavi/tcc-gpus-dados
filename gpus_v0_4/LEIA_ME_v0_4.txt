@@ -1,0 +1,15 @@
+BASE TCC GPUs — v0.4 (rodada parcial), 01/12/2026
+O ZIP original v0.3 está incluído sem alteração; seus CSVs permanecem a base histórica.
+Não concatenar indiscriminadamente novas tabelas e tabelas históricas.
+
+NOVOS ARQUIVOS
+- sr_fg_mfg_raw_v04.csv: 48 condições em 3 jogos, 2 GPUs, 4K, RT. Fonte ComputerBase 23/01/2025, página 8. FPS médio, percentil de 1% em FPS (MSBetweenDisplayChange) e PC Latency. Não são P99 em ms, nem 1% low automaticamente. SR: escala interna não identificada na página; não presumida. FPS-base com FG ativo não publicado nas tabelas transcritas: vazio. RR é variável separada. A fonte alerta que as versões de jogos e a métrica de apresentação diferem dos testes normais. Não misturar com rasterização histórica.
+- sr_fg_mfg_comparacoes_v04.csv: 30 razões descritivas na mesma GPU e jogo; não confundir FPS-base com execução sem FG. Comparações de SR e RR provisórias até validação da escala e parâmetros. Reflex pode afetar latência. Não concluir causalidade sobre otimização.
+- sr_fg_mfg_geracional_v04.csv: 21 comparações por mesmo modo entre 4090 e 5090, complementares; não são parte do índice raster.
+- potencia_adicional_v04.csv: 24 observações de potência; não pareadas a FPS. O teste RTX 5060 usa gráficos de potência medida; possível reuso de valores da publicação CB25_POWER. Não tratar como fontes independentes e não somar como novos experimentos. Doom: ressalva VRAM. Presets e método preciso a validar.
+- corpus_nvidia_v04.csv: 6 comunicados de anúncio (um por arquitetura). Seleção proposta para comparabilidade de gênero documental. Alegações comerciais para H2; não benchmarks independentes. Códigos de SR/FG/MFG se referem às alegações e ao texto, não a todos os gráficos. Ainda faltam slides, páginas técnicas, notas e codificação por gráfico.
+- auditoria_comparacoes_v04.csv: 234 conferências aritméticas e de IDs da v0.3; não valida externamente.
+- auditoria_pares_energia_v04.csv: 0 conferências aritméticas de FPS/W e redução de J/quadro.
+- verificar_v04.py: recalcula e verifica razões de modos e ganhos geracionais.
+- candidatos_aaa_MODELO.csv e sortear_aaa.py: estrutura de cadastro e sorteio; ainda não executado, pois o universo elegível não foi construído. Semente 20261201 proposta, não previamente acordada.
+PENDÊNCIAS: completar universo AAA 2016–2026 sem seleção por presença de SR/FG; conferir requisitos oficiais; ampliar coleta SR/FG (outros segmentos, resoluções, fontes e FSR/XeSS); coletar escala interna, Reflex, CPU Busy, GPU Busy, versões; ampliar pares FPS/potência efetivamente compatíveis e confirmar método dos existentes; auditar variantes e preços; completar cobertura por transição, validar externamente linhas herdadas; produzir índices geométricos e mediana apenas dentro de blocos aprovados. Nenhuma hipótese concluída.

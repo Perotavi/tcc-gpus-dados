@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Se utilizar estes dados, cite a versão específica utilizada e as fontes primárias indicadas nos CSVs."
+title: "Base de dados de desempenho, eficiência energética e reconstrução de imagem em GPUs GeForce (2014–2026)"
+type: dataset
+authors:
+  - family-names: Oliveira
+    given-names: Pedro Otávio Silva de
+version: "0.6"
+date-released: 2026-12-01
+keywords:
+  - GPU
+  - frametime
+  - eficiência energética
+  - super resolution
+  - determinismo tecnológico

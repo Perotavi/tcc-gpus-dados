@@ -1,0 +1,12 @@
+﻿secao,dimensao,status,proximo_passo
+3.1,Variantes de referência e universo de modelos,parcial,Verificar popularidade/vendas ou recorrência; catálogo de preços ainda não inclui todas as variantes.
+3.2/3.3,Metadados e comparabilidade,parcial,"Auditar capturas de presets, API, escala interna, versões, bloqueios CPU/VRAM; separar lançamento e retrospectiva; não agrupar artigos incompatíveis."
+3.4,Frametime e consistência,parcial,"P99/P99,9 em ms da v0.1; novos percentis em FPS não são 1% low; verificar método e unidade."
+3.4,Potência medida e FPS/W,parcial,Potência e índices FPS/W publicados coletados; extrair FPS da mesma condição em cada fonte para calcular eficiência própria.
+3.4/3.6,Preço real e equivalência econômica,parcial,MSRP EUA corrigido pelo CPI-U janeiro 2026; ±10%; ampliar catálogo e extrair pares em mesma bancada; varejo e Brasil não medidos.
+3.5/3.7,"SR, FG, MFG e renderização",pendente,"Registrar nativo, SR, FG e SR+FG separadamente, versões, escala e multiplicador; FPS-base com FG ativo e FPS apresentado."
+3.4/3.7,Latência e diagnóstico,pendente,Latência de sistema em protocolo homogêneo; GPU Busy/CPU Busy/utilização quando disponíveis.
+3.6,Índices geracionais finais,pendente,Média geométrica e mediana dentro de blocos auditados; comparar resoluções e pares nominal/econômico separadamente; anualização exata por data comercial.
+3.8,Materiais comerciais NVIDIA,pendente,"Corpus oficial por arquitetura; codificar métrica, configuração nativa/SR/FG/MFG, notas e ausência de informação."
+3.8,Requisitos oficiais AAA,pendente,"Cinco jogos elegíveis por ano 2016–2026 via sorteio Python com semente fixa; registrar candidatos, exclusões e data de corte."
+3.9,Limites da inferência,contínuo,Benchmarks não demonstram causalidade sobre otimização ou intenção; qualidade visual e impactos ambientais não medidos diretamente.

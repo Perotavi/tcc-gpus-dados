@@ -1,0 +1,15 @@
+BASE TCC GPU v0.3 — 2026-12-01
+Versão cumulativa, preserva v0.2. CSV UTF-8 com BOM.
+Registros: 415 (198 novos); comparações: 234 (116 novas, incluindo variantes complementares); energia: 151 (48 novas); 17 pares FPS/potência na mesma carga, dos quais 5 com Benchlab externo e 12 com TGP reportado (método a confirmar).
+
+Não agregar automaticamente as comparações: campos tipo_comparacao_v03, status, observacao distinguem nominal e complementar; não tratar RT como rasterização. Nas fontes Tweakers anteriores, drivers e SR/FG devem ser validados antes do índice principal. Limites de CPU/VRAM e variantes não equivalentes podem impedir inclusão. A data mensal da fonte não substitui data comercial exata. Nenhum dado faltante foi imputado.
+
+Auditoria: conferência aritmética e referencial de todas as comparações v0.2, conferência parcial de valores externos de CB24_60 e TW19, revisão parcial dos metadados TW19/TW21/CB24. Ver arquivo auditoria_v03.csv. O restante da v0.2 não foi reextraído integralmente.
+
+Energia: fps_potencia_pareados_v03.csv contém apenas pares na mesma publicação e carga. FPS/W e joule/quadro calculados a partir da potência média e FPS; no caso CB24, TGP reportado, método de medição ainda a verificar. TW22 Metro Extreme tem potência, mas Ultra/Medium têm FPS; não combinados. Não usar TDP como potência medida.
+
+Preços, índices econômicos e outros arquivos herdados da v0.2 permanecem como estavam, sem afirmar validação integral. Novos registros enriquecidos apenas quando a variante exata possui preço no catálogo anterior. RTX 3050/5050 ainda requerem MSRP e CPI-U, e todas as variantes precisam de auditoria de preço.
+
+Pendências: ampliar RTX3050→5050 (complementar) com identificação da variante; cobertura de todos os pares em vários jogos, fontes independentes e resoluções; medição de latência/SR/FG/MFG, popularidade de variantes, análise documental e sorteio dos jogos 3.8. A lista de fontes candidatas não é uma coleção de dados já extraídos.
+
+Reprodução: executar montar_v0_3.py após extrair o pacote completo. O script usa a pasta gpus_v0_2 ou extrai o ZIP anterior incluído em versoes_anteriores. Gera uma pasta e um ZIP com sufixo _reproduzida; não altera a v0.2 nem a v0.3 entregue.

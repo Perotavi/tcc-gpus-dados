@@ -1,0 +1,1 @@
+Os quatro CSVs são a cópia de entrada v0.1 preservada dentro do ZIP original v0.2. O README e o script v0.1 também foram recuperados desse ZIP. Não havia um ZIP autônomo da v0.1; esta pasta não é apresentada como um arquivo original independente.

@@ -1,0 +1,4 @@
+﻿fonte,url,status,decisao
+MobyGames,https://www.mobygames.com/,bloqueio 403 registrado v0.5; universo não enumerado,não sortear lista parcial
+PCGamingWiki,https://www.pcgamingwiki.com/wiki/List_of_games_available_on_Steam,"alternativa identificada; lista ampla, data pode não equivaler a primeiro lançamento PC","necessária triagem por ano, porte AAA e requisitos; não utilizar como universo final sem validação"
+Steam/distribuidoras,https://store.steampowered.com/,piloto expandido,não probabilístico; não estimar prevalência populacional

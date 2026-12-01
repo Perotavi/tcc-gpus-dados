@@ -1,0 +1,26 @@
+﻿transicao,gpu_anterior,vram_anterior,preco_anterior,gpu_candidata,vram_candidata,preco_candidata,variacao_preco_pct,ordem_proximidade,status,observacao
+Maxwell → Pascal,GTX 950,2,217.0021,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Maxwell → Pascal,GTX 960,2,276.95,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Maxwell → Pascal,GTX 970,4,449.5545,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Maxwell → Pascal,GTX 980,4,750.1685,GTX 1080,8,811.001,8.1092,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Maxwell → Pascal,GTX 980 Ti,6,884.5555,GTX 1080 Ti,11,932.5275,5.4233,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Maxwell → Pascal,GTX 980 Ti,6,884.5555,GTX 1080,8,811.001,-8.3154,2,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Pascal → Turing,GTX 1050,2,146.662,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Pascal → Turing,GTX 1060,6,336.5683,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Pascal → Turing,GTX 1070,8,511.4577,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Pascal → Turing,GTX 1080,8,811.001,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Pascal → Turing,GTX 1080 Ti,11,932.5275,RTX 2080,8,900.6182,-3.4218,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Turing → Ampere,GTX 1650,4,189.6417,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Turing → Ampere,RTX 2060,6,450.9636,RTX 3060,12,406.8525,-9.7815,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Turing → Ampere,RTX 2070,8,641.7967,RTX 3070,8,623.3035,-2.8815,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Turing → Ampere,RTX 2080,8,900.6182,RTX 3080,10,873.4868,-3.0125,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Turing → Ampere,RTX 2080 Ti,11,1287.1496,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Ampere → Ada Lovelace,RTX 3060,12,406.8525,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Ampere → Ada Lovelace,RTX 3070,8,623.3035,RTX 4070,12,642.2205,3.035,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Ampere → Ada Lovelace,RTX 3080,10,873.4868,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Ampere → Ada Lovelace,RTX 3080 Ti,12,1435.3437,RTX 4080,16,1309.9185,-8.7383,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Ampere → Ada Lovelace,RTX 3090,24,1873.1856,RTX 4090,24,1745.1577,-6.8348,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Ada Lovelace → Blackwell,RTX 4060,8,318.7397,RTX 5060,8,302.5224,-5.0879,1,candidato preliminar; requer bateria comum,O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Ada Lovelace → Blackwell,RTX 4070,12,642.2205,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Ada Lovelace → Blackwell,RTX 4080,16,1309.9185,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.
+Ada Lovelace → Blackwell,RTX 4090,24,1745.1577,,,,,,sem candidato no catálogo atual (incompleto),O universo de modelos/variantes e disponibilidade de benchmark ainda não foi fechado.

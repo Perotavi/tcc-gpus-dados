@@ -1,0 +1,23 @@
+BASE PRELIMINAR — MAXWELL → PASCAL | TCC
+Coleta inicial: 01/12/2026. Não constitui corpus final validado.
+
+ARQUIVOS
+benchmarks_raw.csv: 154 registros por GPU/condição, 149 com FPS médio publicado. Campos vazios indicam valor não disponível ou ainda não transcrito (não são zeros).
+comparacoes.csv: 73 comparações derivadas, dentro da mesma fonte, jogo, resolução, preset e API. As variantes e os identificadores dos registros de origem são preservados. Comparabilidade documental final ainda pendente.
+indices_publicados.csv: 25 índices publicados ou razões calculadas a partir dos agregados publicados. Não misturar com observações individuais, nem contar como evidência independente quando reutilizam o mesmo teste.
+fontes.csv: 12 referências consultadas/candidatas, com URLs, informações da bancada e ressalvas. Dez contribuíram com números; duas foram catalogadas para extração posterior.
+montar_base.py: transcrição manual estruturada e cálculo dos indicadores com a biblioteca padrão do Python. Não realiza download de dados. Execute na pasta para reproduzir os quatro CSVs.
+
+FORMATO
+UTF-8 com BOM, delimitador vírgula, decimal ponto. Python/Pandas: pd.read_csv('benchmarks_raw.csv', encoding='utf-8-sig').
+FPS médio: valor publicado, sem recalcular. Intervalo equivalente (ms): 1000/FPS médio; não é uma medição de tempo de trabalho da GPU nem substitui a distribuição de frametimes. Ganho FPS (%) = 100*(FPS_novo/FPS_anterior-1). Redução do intervalo equivalente (%) = 100*(1-t_novo/t_anterior). P99/P99.9 em ms: valores transcritos da fonte; redução calculada separadamente. FPS mínimo e P99 expresso em FPS não equivalem automaticamente a 1% low. Não houve conversão entre essas métricas. Índices publicados são arredondados conforme a fonte.
+
+VALIDAÇÃO PENDENTE
+- Confirmar presets, escala de resolução interna, RT/SR/FG, versões de jogos, driver e modelo/VRAM quando não explicitamente identificados. O campo renderizacao é deliberadamente provisório. Sem essa confirmação, não classificar automaticamente como rasterização nativa.
+- ComputerBase 2016/2017 utiliza protocolo histórico e medições reaproveitadas com drivers distintos. Não classificar como reteste simultâneo. Não duplicar os resultados do mesmo teste reproduzidos em artigos posteriores.
+- Tweakers 2021 emprega GTX 960 2 GB; ComputerBase 2016/2017, GTX 960 4 GB. Analisar as variantes separadamente. Em Tweakers 2019 e ComputerBase 2018, verificar variantes nos textos de metodologia.
+- Dirt 5 (Tweakers 2021): percentis rotulados em ms são incompatíveis com a ordem esperada de percentis superiores de frametime. Foram preservados em colunas de auditoria separadas; nenhuma redução foi calculada para eles. Não reinterpretar como FPS sem confirmação.
+- Possíveis gargalos CPU/VRAM são sinalizações para investigação, não diagnósticos confirmados. Ausência de resultados não significa FPS zero.
+- A seleção de jogos e configurações transcritos é inicial e não exaustiva. Não estimar um índice geracional definitivo com esta seleção; completar as baterias elegíveis com critérios uniformes, registrar exclusões e evitar misturar fontes, resoluções, presets e tipos de benchmark.
+- Não foram extraídos traces individuais, latência, potência medida, MSRP/CPI-U ou medidas suficientes de 1% low/0,1% low para todos os pares. As respectivas análises ficam pendentes. Percentis publicados não permitem reconstituir a série temporal completa.
+- Não usar a base para inferir causalidade sobre otimização do código ou comprovar hipótese antes das validações.

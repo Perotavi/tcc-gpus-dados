@@ -1,0 +1,27 @@
+﻿transicao,segmento,fonte_id,resolucao,comparacoes
+Ada Lovelace → Blackwell,x90,GN25_80,3840x2160,3
+Ampere → Ada Lovelace,x60,CB24_60,1920x1080,13
+Ampere → Ada Lovelace,x70,TS25_70,1920x1080,1
+Maxwell → Pascal,x50,CB16,1920x1080,2
+Maxwell → Pascal,x50,CB17,1920x1080,1
+Maxwell → Pascal,x50,TW19,1920x1080,11
+Maxwell → Pascal,x50,TW19,2560x1440,12
+Maxwell → Pascal,x60,CB16,1920x1080,2
+Maxwell → Pascal,x60,CB17,1920x1080,1
+Maxwell → Pascal,x60,CB18_60,1920x1080,2
+Maxwell → Pascal,x60,CB18_60,3840x2160,1
+Maxwell → Pascal,x60,TW21,1920x1080,4
+Maxwell → Pascal,x70,CB16,1920x1080,2
+Maxwell → Pascal,x70,CB17,1920x1080,1
+Maxwell → Pascal,x70,TW21,1920x1080,6
+Maxwell → Pascal,x80,CB16,1920x1080,2
+Maxwell → Pascal,x80,CB17,1920x1080,1
+Maxwell → Pascal,x80,CB18_80,1920x1080,3
+Maxwell → Pascal,x80,CB18_80,3840x2160,2
+Maxwell → Pascal,x80,TW21,1920x1080,7
+Maxwell → Pascal,x80 Ti,CB17,1920x1080,3
+Maxwell → Pascal,x80 Ti,CB17,2560x1440,3
+Maxwell → Pascal,x80 Ti,TW21,1920x1080,7
+Pascal → Turing,x60,CB24_60,1920x1080,13
+Turing → Ampere,x60,CB24_60,1920x1080,13
+Turing → Ampere,x70,TS25_70,1920x1080,2

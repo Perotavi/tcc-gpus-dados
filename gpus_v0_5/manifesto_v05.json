@@ -1,0 +1,20 @@
+{
+  "benchmarks_historicos": 463,
+  "novos_historicos": 48,
+  "comparacoes_historicas": 254,
+  "comparacoes_historicas_novas": 20,
+  "registros_antigos_rechecados": 22,
+  "registros_modos": 168,
+  "novos_modos": 120,
+  "novos_modos_amd": 10,
+  "comparacoes_modos_novas": 66,
+  "comparacoes_geracionais_modos_novas": 52,
+  "pares_energia": 17,
+  "pares_energia_rechecados_cs2": 4,
+  "energia_publicada_nova": 8,
+  "cpi_meses": 28,
+  "documentos_nvidia": 10,
+  "jogos_piloto": 6,
+  "perfis_piloto": 21,
+  "jogos_sorteados": 0
+}

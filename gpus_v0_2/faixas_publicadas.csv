@@ -1,0 +1,8 @@
+﻿fonte_id,gpu_anterior,gpu_nova,resolucoes,preset,ganho_min_pct,ganho_max_pct,observacao,url
+TS25_60,RTX 2060,RTX 3060,1080p e 1440p,Low/Medium,16,17,Faixa publicada; extremos não atribuídos a uma resolução sem verificar gráfico.,https://www.techspot.com/review/3012-nvidia-geforce-rtx-60-class/
+TS25_60,RTX 3060,RTX 4060,1080p e 1440p,Low/Medium,14,16,Faixa publicada; extremos não atribuídos a uma resolução sem verificar gráfico.,https://www.techspot.com/review/3012-nvidia-geforce-rtx-60-class/
+TS25_60,RTX 4060,RTX 5060,1080p e 1440p,Low/Medium,26,28,Faixa publicada; extremos não atribuídos a uma resolução sem verificar gráfico.,https://www.techspot.com/review/3012-nvidia-geforce-rtx-60-class/
+TS25_60,RTX 2060,RTX 3060,1080p e 1440p,High/Ultra,19,21,Faixa publicada; extremos não atribuídos a uma resolução sem verificar gráfico.,https://www.techspot.com/review/3012-nvidia-geforce-rtx-60-class/
+TS25_60,RTX 3060,RTX 4060,1080p e 1440p,High/Ultra,7,8,Faixa publicada; extremos não atribuídos a uma resolução sem verificar gráfico.,https://www.techspot.com/review/3012-nvidia-geforce-rtx-60-class/
+TS25_60,RTX 4060,RTX 5060,1080p e 1440p,High/Ultra,21,22,Faixa publicada; extremos não atribuídos a uma resolução sem verificar gráfico.,https://www.techspot.com/review/3012-nvidia-geforce-rtx-60-class/
+TS25_70,RTX 2070,RTX 3070,"1080p, 1440p e 4K",High/Ultra,57,68,Faixa publicada; não imputar valores por resolução.,https://www.techspot.com/review/3057-nvidia-geforce-rtx-70-series/

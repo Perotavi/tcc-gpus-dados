@@ -1,0 +1,11 @@
+﻿veiculo,titulo,url,segmento,status,prioridade
+Tweakers,RTX 3080 (2020),https://tweakers.net/reviews/8152/nvidia-geforce-rtx-3080-maakt-nvidia-de-hoge-verwachtingen-waar.html,x80/x80 Ti,localizada; extração adicional pendente,lançamento; validar drivers
+Tweakers,RTX 3090 (2020),https://tweakers.net/reviews/8194/nvidia-geforce-rtx-3090-de-overtreffende-trap-van-ampere.html,x90,localizada; extração adicional pendente,sem antecessora x90 Turing; comparações econômicas
+TechSpot,RTX 3050 6GB (2024),https://www.techspot.com/review/2816-nvidia-geforce-rtx-3050-6gb/,x50,localizada; extração adicional pendente,variantes 6 e 8 GB separadas
+TechSpot,RTX 3050 (2022),https://www.techspot.com/review/2403-nvidia-geforce-rtx-3050/,x50,localizada; extração adicional pendente,"consumo sistema, não combinar com board power"
+TechSpot,RTX 5050 (2025),https://www.techspot.com/review/3011-nvidia-geforce-rtx-5050/,x50,localizada; extração adicional pendente,sem Ada x50 desktop; avaliar comparações econômicas
+ComputerBase,RTX 5050 (2025),https://www.computerbase.de/artikel/grafikkarten/nvidia-geforce-rtx-5050-test.93679/,x50,localizada; extração adicional pendente,verificar variantes e modos SR
+ComputerBase,RTX 3050 (2022),https://www.computerbase.de/artikel/grafikkarten/nvidia-geforce-rtx-3050-test.79429/,x50,localizada; extração adicional pendente,validar consumo e 1650 SUPER vs 1650
+Tweakers,RTX 2080 Super (2019),https://tweakers.net/reviews/7236/rtx-2080-super-niet-zo-super-als-de-rest.html,x80,localizada; extração adicional pendente,variantes complementares
+Gamers Nexus,RTX 5090 (2025),https://gamersnexus.net/gpus/nvidia-geforce-rtx-5090-founders-edition-review-benchmarks-gaming-thermals-power,x90,localizada; extração adicional pendente,medição elétrica externa; complementar v0.2
+ComputerBase,"RTX 5080/5090, Leistungsaufnahme 2025",https://www.computerbase.de/artikel/grafikkarten/grafikkarten-2025-leistungsaufnahme.92789/,x80/x90,localizada; extração adicional pendente,parear somente jogos/presets idênticos

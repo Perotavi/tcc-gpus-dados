@@ -1,0 +1,28 @@
+﻿transicao,gpu_anterior,vram_anterior,preco_anterior,status,gpu_candidata,vram_candidata,preco_candidata,variacao_preco_pct,ordem_proximidade,observacao
+Maxwell → Pascal,GTX 950,2,217.00208,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Maxwell → Pascal,GTX 960,2,276.94998,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Maxwell → Pascal,GTX 960,4,,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Maxwell → Pascal,GTX 970,4,449.5545,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Maxwell → Pascal,GTX 980,4,750.16846,candidato mais próximo; só comparar se houver mesmo bloco,GTX 1080,8,811.00095,8.1091781,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Maxwell → Pascal,GTX 980 Ti,6,884.55547,candidato mais próximo; só comparar se houver mesmo bloco,GTX 1080 Ti,11,932.52755,5.4232977,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Maxwell → Pascal,GTX 980 Ti,6,884.55547,alternativo; não substituir automaticamente,GTX 1080,8,811.00095,-8.3154215,2,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Pascal → Turing,GTX 1050,2,146.66204,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Pascal → Turing,GTX 1060,6,336.56826,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Pascal → Turing,GTX 1070,8,511.45768,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Pascal → Turing,GTX 1080,8,811.00095,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Pascal → Turing,GTX 1080 Ti,11,932.52755,candidato mais próximo; só comparar se houver mesmo bloco,RTX 2080,8,900.61816,-3.4218168,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Turing → Ampere,GTX 1650,4,189.64166,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Turing → Ampere,RTX 2060,6,450.96359,candidato mais próximo; só comparar se houver mesmo bloco,RTX 3060,12,406.85252,-9.781516,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Turing → Ampere,RTX 2070,8,641.79666,candidato mais próximo; só comparar se houver mesmo bloco,RTX 3070,8,623.30349,-2.8814692,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Turing → Ampere,RTX 2080,8,900.61816,candidato mais próximo; só comparar se houver mesmo bloco,RTX 3080,10,873.48681,-3.012525,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Turing → Ampere,RTX 2080 Ti,11,1287.1496,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Ampere → Ada Lovelace,RTX 3060,12,406.85252,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Ampere → Ada Lovelace,RTX 3070,8,623.30349,candidato mais próximo; só comparar se houver mesmo bloco,RTX 4070,12,642.22053,3.034966,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Ampere → Ada Lovelace,RTX 3080,10,873.48681,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Ampere → Ada Lovelace,RTX 3080 Ti,12,1435.3437,candidato mais próximo; só comparar se houver mesmo bloco,RTX 4080,16,1309.9185,-8.7383402,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Ampere → Ada Lovelace,RTX 3090,24,1873.1856,candidato mais próximo; só comparar se houver mesmo bloco,RTX 4090,24,1745.1577,-6.8347665,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Ampere → Ada Lovelace,RTX 3050,8,288.06091,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Ada Lovelace → Blackwell,RTX 4060,8,318.73969,candidato mais próximo; só comparar se houver mesmo bloco,RTX 5060,8,302.52235,-5.0879567,1,catálogo e edição MSRP parcialmente validados; não prova equivalência de segmento
+Ada Lovelace → Blackwell,RTX 4070,12,642.22053,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Ada Lovelace → Blackwell,RTX 4080,16,1309.9185,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,
+Ada Lovelace → Blackwell,RTX 4090,24,1745.1577,sem candidato no catálogo incompleto ou MSRP indisponível,,,,,,

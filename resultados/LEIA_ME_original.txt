@@ -1,0 +1,25 @@
+TCC — material suplementar dos capítulos 4–7
+Data de consolidação: 01/12/2026
+
+Base de entrada: Base_TCC_GPUs_v0.6.zip (diretório gpus_v0_6).
+Reprodução: instale Python 3 com pandas, numpy e matplotlib; execute:
+  python gerar_comparativos.py /caminho/para/gpus_v0_6
+Os PNGs e indices_por_bloco.csv são gravados ao lado do script.
+O CSV agrupa por fonte, transição, segmento, par, VRAM, resolução e preset; não combina bancadas distintas. As médias geométricas são calculadas a partir das razões de desempenho. Os registros são exploratórios quando as condições experimentais ou as variantes permanecem não confirmadas. n indica observações, não testes independentes.
+
+Ordem das figuras inseridas no TCC (Figura 1 já existia no referencial):
+2 = 01_cobertura.png
+3 = 13_maxwell_pascal.png
+4 = 02_historico_4k.png
+5 = 12_historico_tw25.png
+6 = 03_x60_fps.png
+7 = 04_x60_p99.png
+8 = 05_x60_sensibilidade.png
+9 = 06_economia.png
+10 = 07_energia_externa.png
+11 = 08_energia_telemetria.png
+12 = 11_escalas.png
+13 = 09_sr_historico.png
+14 = 10_fg_latencia.png
+
+Os gráficos são seleções analíticas; o CSV contém todos os grupos calculados. Não inferir FPS-base a partir de FG, nem equiparar telemetria a medição elétrica externa. O P99 derivado dos percentis publicados não é série de frametime medido. A coleta documental de requisitos não é uma amostra aleatória e não estabelece a primeira ocorrência absoluta de um requisito.

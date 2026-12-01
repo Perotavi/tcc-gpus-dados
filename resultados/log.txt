@@ -1,0 +1,23 @@
+Grupos 117
+   fonte_id gpu_anterior    gpu_nova                                   preset  n  ganho_geo_fps_pct  reducao_p99_pct
+CB25_NATIVE     RTX 4090    RTX 5090 TAA Native; preset detalhado a confirmar  3          27.246805        18.974551
+    CB18_80      GTX 980    GTX 1080                                      Low  2          68.316858              NaN
+    TW18_80     GTX 1080    RTX 2080                                    Ultra 11          38.825513              NaN
+    TW18_80  GTX 1080 Ti RTX 2080 Ti                                    Ultra 11          33.869451              NaN
+    GN25_80     RTX 4090    RTX 5090                    configuração da fonte  3          26.929250              NaN
+
+ECON fonte_id gpu_anterior    gpu_nova resolucao                                  preset  n  preco_pct  ganho_geo_fps_pct  ganho_geo_fps_usd_pct  ganho_geo_anual_pct
+    CB16      GTX 980    GTX 1080 1920x1080             protocolo ComputerBase 2016  2     8.1092          36.681255              26.428897            20.621652
+    CB17   GTX 980 Ti GTX 1080 Ti 1920x1080                  protocolo ComputerBase  3     5.4233          44.276351              36.854342            23.301591
+    CB17   GTX 980 Ti GTX 1080 Ti 2560x1440                  protocolo ComputerBase  3     5.4233          72.014921              63.165944            36.335569
+    TW21      GTX 980    GTX 1080 1920x1080                                  Medium  4     8.1092          76.998180              63.721700            40.857917
+    TW21      GTX 980    GTX 1080 1920x1080                                   Ultra  3     8.1092          95.587105              80.916277            49.556101
+    TW21   GTX 980 Ti GTX 1080 Ti 1920x1080                                  Medium  4     5.4233          76.723609              67.632390            38.455787
+    TW21   GTX 980 Ti GTX 1080 Ti 1920x1080                                   Ultra  3     5.4233          81.986240              72.624335            40.797009
+ CB24_60     RTX 2060    RTX 3060 1920x1080 configuração da fonte; validar capturas 13    -9.7815          16.764074              29.423680             7.722989
+
+ENERGY    gpu_anterior  gpu_nova  ganho_fps_w_pct  variacao_w_pct
+12     RTX 3080  RTX 4080          50.1636         -2.8628
+13     RTX 4080  RTX 5080          20.3043          3.4033
+14     RTX 3090  RTX 4090          48.1422         13.3986
+15     RTX 4090  RTX 5090           5.7053         39.9771

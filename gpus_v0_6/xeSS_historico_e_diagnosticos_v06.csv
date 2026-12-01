@@ -1,0 +1,3 @@
+﻿tema,data,jogo,url,evidencia,status
+XeSS 1.0,2022-09-27,Shadow of the Tomb Raider,https://www.tomshardware.com/news/shadow-of-the-tomb-raider-xess-tested,"teste independente inicial; 1440p Highest sem RT; i9-12900K, OCAT; texto informa intervalos de ganhos, valores por GPU em gráfico não transcritos",qualitativo; não inserir FPS não recuperado
+GPU Busy / CPU Busy,,,https://gamersnexus.net/gpus-gn-extras-cpus/problem-gpu-benchmarks-reality-vs-numbers-animation-error-methodology-white,discussão de metodologia e gargalos; não obtida série numérica pareada,lacuna; não estimar a partir de utilização ou FPS

@@ -1,0 +1,40 @@
+BASE TCC GPUs v0.5 — CONSOLIDAÇÃO DA RODADA DE 01/12/2026
+
+Não é uma base integralmente validada ou uma coleta exaustiva. A v0.5 encerra a rodada de busca realizada, mas não permite declarar a seção 3.8 ou a validação externa concluídas. Os arquivos v0.3 e v0.4 são preservados, inclusive os ZIPs anteriores. O documento Google Docs não foi alterado.
+
+CONTAGENS (não somar medidas heterogêneas como se fossem ensaios independentes):
+{
+  "benchmarks_historicos": 463,
+  "novos_historicos": 48,
+  "comparacoes_historicas": 254,
+  "comparacoes_historicas_novas": 20,
+  "registros_antigos_rechecados": 22,
+  "registros_modos": 168,
+  "novos_modos": 120,
+  "novos_modos_amd": 10,
+  "comparacoes_modos_novas": 66,
+  "comparacoes_geracionais_modos_novas": 52,
+  "pares_energia": 17,
+  "pares_energia_rechecados_cs2": 4,
+  "energia_publicada_nova": 8,
+  "cpi_meses": 28,
+  "documentos_nvidia": 10,
+  "jogos_piloto": 6,
+  "perfis_piloto": 21,
+  "jogos_sorteados": 0
+}
+
+USO DOS ARQUIVOS
+- benchmarks_historicos_v05: inclui observações herdadas, atualização de registros CB18 pelo mesmo ID, e observações adicionais. Metadados desconhecidos permanecem vazios; nenhum registro é marcado como apto incondicionalmente ao índice principal.
+- auditoria_historica_v05: conferência por registro antigo, inclusive aqueles não rechecados. Os dados de Overwatch 1080p foram mantidos do arquivo anterior. A auditoria aritmética não é validação empírica.
+- comparacoes_historicas_v05 e indices_historicos_exploratorios_v05: razão FPS, intervalo equivalente 1000/FPS, percentis equivalentes, médias geométricas por fonte e resolução; análise de sensibilidade; não misturar com agregados de artigos. As colunas econômicas herdadas não constituem preços confirmados; utilizar catálogo v0.5.
+- ganhos_publicados_adicionais_v05: percentuais arredondados, incluindo divergência do texto GN em RE4 4K. Não imputar FPS.
+- sr_fg_mfg_raw_v05: inclui v0.4 + três novos blocos; LDAT separado de PC Latency; RX 7800 XT só controle auxiliar, fora do índice GeForce; os dados 2026 Quality não são nativos e o fator FG está em branco quando não confirmado. FPS-base com FG ativo não é derivado por divisão.
+- sr_fg_mfg_comparacoes_v05 e sr_fg_mfg_geracional_v05: descritivos, não unir a índices nativos, exigir escala igual e modo RR/FG compatíveis.
+- cpi_u_validado_v05: índices BLS all items NSA, todos os 26 meses anteriores conferidos e dois adicionais; gpus_precos_v05 e pares_precos_candidatos_v05: MSRP ajustado e candidatos dentro de 10%, seleção provisória, não significa disponibilidade de benchmark pareado.
+- energia_registros_pareados_revalidados_v05: valores CS2 rechecados, não novos ensaios; energia_pares_v05: 17 comparações herdadas e nova auditoria aritmética; energia_publicada_adicional_v05: índices publicados e watts separados, não calcular FPS por produto de índice arredondado. v0.4 potência adicional não é pareada.
+- corpus_nvidia_v05: materiais de promoção, páginas atuais não são necessariamente versões originais de lançamento; não misturar com testes independentes.
+- requisitos_aaa_piloto_v05: perfis oficiais exploratórios, NÃO amostra sorteada. Não calcular prevalência. Catálogo anual bloqueado; log_amostragem_aaa_v05 documenta ausência de universo. Script protegido contra lista vazia, triagem incompleta ou ausência de autorização de universo validado. Semente proposta 20261201; não selecionada por resultado.
+- controle_metodologia_v05: status real por dimensão. Não foram escritos capítulos, gráficos ou conclusão.
+
+REPRODUÇÃO: a partir da pasta descompactada, execute python gpus_v0_5/montar_v05.py (Python 3, pandas, numpy). Os números extraídos manualmente estão registrados no script; conferir URLs e localizadores. Reexecução sem acesso à internet. Não reexecutar os scripts antigos se quiser preservar os originais.

@@ -1,0 +1,7 @@
+﻿bloco,gpu_anterior,gpu_nova,n,filtro,ganho_geometrico_fps_pct,reducao_geometrica_p99_ms_pct,mediana_ganho_fps_pct,status
+CB24_60,GTX 1060,RTX 2060,13,todos,79.1771,43.3064,82.2727,"exploratório, resolução e plataforma comuns; preset/SR em cada captura a confirmar"
+CB24_60,GTX 1060,RTX 2060,10,sem VRAM/qualidade sinalizada,74.2921,41.486,70.6065,"exploratório, resolução e plataforma comuns; preset/SR em cada captura a confirmar"
+CB24_60,RTX 2060,RTX 3060,13,todos,16.7641,16.0928,16.7178,"exploratório, resolução e plataforma comuns; preset/SR em cada captura a confirmar"
+CB24_60,RTX 2060,RTX 3060,10,sem VRAM/qualidade sinalizada,14.6036,12.0345,14.9854,"exploratório, resolução e plataforma comuns; preset/SR em cada captura a confirmar"
+CB24_60,RTX 3060,RTX 4060,13,todos,22.3481,12.1864,26.9841,"exploratório, resolução e plataforma comuns; preset/SR em cada captura a confirmar"
+CB24_60,RTX 3060,RTX 4060,10,sem VRAM/qualidade sinalizada,23.4344,15.6697,26.5935,"exploratório, resolução e plataforma comuns; preset/SR em cada captura a confirmar"

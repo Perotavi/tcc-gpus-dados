@@ -1,0 +1,16 @@
+﻿secao,dimensao,status,evidencia
+3.1,Recorte e arquiteturas,definido,mantido GeForce desktop; AMD/Intel auxiliares
+3.1,Variantes,parcial,frequência observada; vendas/popularidade não comprovadas
+3.2,Fontes independentes,parcial,novos testes sobretudo ComputerBase; Tom’s Hardware XeSS inicial qualitativo
+3.3,Validação e comparabilidade,parcial,52 registros x60 reconferidos (FPS) e percentis acrescentados; novos dados com metadados parciais; demais históricos ainda requerem auditoria
+3.4,Frametime e percentis,ampliado,P99/P99.8 derivados quando definição publicada; sem inventar traços brutos
+3.4,Energia,"ampliado, parcial","24 medições pareadas no mesmo protocolo, 18 comparações; telemetria com viés relatado"
+3.4,Latência,parcial,preservada v0.5; não equiparar LDAT e PC Latency
+3.4,CPU/GPU Busy,insuficiente,sem série pareada; diagnóstico qualitativo
+3.5,SR e escala,ampliado,"DLSS 1 original até 4.5, FSR 1–4, XeSS 1.3 numérico e 1.0 qualitativo; escala efetiva ausente"
+3.5,FG/MFG/RR,parcial,preservada v0.5; escalas desconhecidas não elegíveis para paridade
+3.6,Comparações e preço,parcial,novas comparações recentes; preços selecionados rechecados; CPI preservado
+3.7,"CSV, rastreabilidade, scripts",consolidado,base cumulativa e script determinístico; gráficos não solicitados nesta etapa
+3.8,Comunicação NVIDIA,parcial,"15 documentos, incluindo série x60; codificação textual, gráficos ainda não exaustivos"
+3.8,AAA,piloto ampliado; sorteio não realizado,todos os anos representados; universo elegível não enumerado
+3.9,Limitações,documentadas,não alterar método sem aprovação; A e C inconclusivas; B indícios

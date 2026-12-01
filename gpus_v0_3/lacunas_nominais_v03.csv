@@ -1,0 +1,4 @@
+﻿segmento,transicao,status,tratamento
+x50,Ampere → Ada Lovelace → Blackwell,sem x50 desktop em Ada no recorte,"RTX 3050→5050 somente complementar, salto de duas arquiteturas"
+x80 Ti,Ampere → Ada Lovelace → Blackwell,sem sucessora nominal x80 Ti no recorte,não substituir automaticamente por x80 ou x90
+x90,Pascal/Turing → Ampere,sem antecessora GeForce x90 nominal moderna,"comparação cruzada por faixa real de preço, se elegível"

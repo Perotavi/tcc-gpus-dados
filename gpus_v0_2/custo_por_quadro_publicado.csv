@@ -1,0 +1,4 @@
+﻿fonte_id,gpu_anterior,gpu_nova,resolucao,reducao_custo_por_quadro_pct,observacao,url
+TS25_70,RTX 2070,RTX 3070,2560x1440,43,Índice com inflação ajustada publicado pela fonte; base própria; não juntar aos nossos MSRP sem conferir cálculo.,https://www.techspot.com/review/3057-nvidia-geforce-rtx-70-series/
+TS25_70,RTX 3070,RTX 4070,2560x1440,22,Índice com inflação ajustada publicado pela fonte; base própria; não juntar aos nossos MSRP sem conferir cálculo.,https://www.techspot.com/review/3057-nvidia-geforce-rtx-70-series/
+TS25_70,RTX 4070,RTX 5070,2560x1440,28,Índice com inflação ajustada publicado pela fonte; base própria; não juntar aos nossos MSRP sem conferir cálculo.,https://www.techspot.com/review/3057-nvidia-geforce-rtx-70-series/

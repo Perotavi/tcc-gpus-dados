@@ -1,0 +1,7 @@
+﻿fonte_id,resolucao,gpu_anterior,gpu_nova,cenario,n_jogos,n_comparacoes,ganho_geometrico_pct,mediana_ganho_pct,status
+CB18_60,1920x1080,GTX 960,GTX 1060,todos,7,7,68.473966,71.767241,"descritivo; variante, escala e metadados pendentes; não agregar fontes"
+CB18_60,1920x1080,GTX 960,GTX 1060,sem flag CPU/VRAM,6,6,71.343397,72.000321,"descritivo; variante, escala e metadados pendentes; não agregar fontes"
+CB18_60,3840x2160,GTX 960,GTX 1060,todos,7,7,76.894043,76.506024,"descritivo; variante, escala e metadados pendentes; não agregar fontes"
+CB18_80,1920x1080,GTX 980,GTX 1080,todos,7,7,53.846023,62.032598,"descritivo; variante, escala e metadados pendentes; não agregar fontes"
+CB18_80,1920x1080,GTX 980,GTX 1080,sem flag CPU/VRAM,6,6,65.045004,63.313253,"descritivo; variante, escala e metadados pendentes; não agregar fontes"
+CB18_80,3840x2160,GTX 980,GTX 1080,todos,7,7,68.159892,68.175766,"descritivo; variante, escala e metadados pendentes; não agregar fontes"
