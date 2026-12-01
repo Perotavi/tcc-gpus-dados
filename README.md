@@ -108,17 +108,3 @@ Não rode `sortear_aaa_validado.py` com a lista piloto ou o modelo de candidatos
 A integridade estrutural e a aritmética não substituem a conferência da publicação original. Parte dos dados antigos, variantes, datas, escalas e configurações de teste permanece provisória. Apenas 52 valores da bateria x60 foram reconferidos na v0.6, com 52 percentis acrescentados; existem ressalvas de VRAM/texturas. A cobertura de transições é desigual. Não há série sistemática de CPU Busy/GPU Busy nem traços de frametime para todos os testes. A amostragem probabilística de 55 jogos não foi concluída. A análise documental piloto demonstra ocorrências, não prevalência. As hipóteses A e C não foram confirmadas em toda a extensão prevista; os comunicados oferecem apoio qualitativo à B, com contrapontos. Os dados não provam negligência de otimização, obsolescência planejada ou Paradoxo de Jevons.
 
 A compilação, estruturação, scripts e redação analítica contaram com assistência de IA generativa. Os dados provêm das fontes indicadas, e não de medições executadas pela IA; recomenda-se a conferência humana das transcrições, metadados e interpretações antes do depósito definitivo. O responsável acadêmico deve confirmar as condições de uso de cada fonte e aprovar a versão publicada.
-
-## Citação
-
-OLIVEIRA, Pedro Otávio Silva de. **Base de dados de desempenho, eficiência energética e reconstrução de imagem em GPUs GeForce (2014–2026)**. Versão 0.6. Itajubá, 2026. Conjunto de dados e scripts de análise. Material suplementar do TCC.
-
-Citação no texto: `(Oliveira, 2026)`.
-
-Após publicação: acrescentar à referência o endereço real da release v0.6 ou do commit específico e a data de acesso. O arquivo `CITATION.cff` oferece metadados para o recurso “Cite this repository” do GitHub. Cite também os veículos originais, principalmente ao discutir medições específicas.
-
-## Publicação e direitos
-
-Antes de tornar o repositório público, revisar os direitos de redistribuição dos dados de terceiros e confirmar a licença aplicável aos próprios scripts e à documentação com o autor/orientador. Não foi atribuída licença por decisão automática. Não há PDFs de artigos, cópias integrais de páginas ou conversas privadas neste pacote. Os arquivos históricos são incluídos como registros da pesquisa. O depósito ainda não foi publicado e não possui DOI ou URL definitiva.
-
-Sugestão: criar um repositório GitHub chamado `tcc-gpus-dados`, enviar o conteúdo desta pasta (incluindo arquivos ocultos, se aplicável), criar uma release com tag `v0.6`, preferencialmente imutável, e manter o endereço dessa versão na referência. Se fizer correções nos dados posteriormente, criar nova versão sem apagar a anterior. `SHA256SUMS.txt` permite verificar os arquivos distribuídos; se alterar um arquivo, atualize os hashes na nova versão.
